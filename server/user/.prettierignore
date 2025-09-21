@@ -1,0 +1,27 @@
+# Node modules
+node_modules
+
+# Build outputs
+dist
+build
+coverage
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.* 
+
+# Package lock files (optional if you don’t want formatting changes there)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore IDE/project settings
+.vscode
+.idea
+
+# Ignore generated files
+*.min.js
+*.min.css

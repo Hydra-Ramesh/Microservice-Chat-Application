@@ -1,0 +1,22 @@
+{
+  "name": "mail",
+  "version": "1.0.0",
+  "description": "It is the Mail Service of Chat Application",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hydra-Ramesh/Microservice-Chat-Application.git"
+  },
+  "author": "Ramesh Das",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hydra-Ramesh/Microservice-Chat-Application/issues"
+  },
+  "homepage": "https://github.com/Hydra-Ramesh/Microservice-Chat-Application#readme",
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
